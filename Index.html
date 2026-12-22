@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fábrica de Contenido IA</title>
+<style>
+body{margin:0;background:#0b1020;color:#fff;font-family:sans-serif;text-align:center}
+h1{padding:20px 10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;padding:16px}
+.card{background:#151c33;border-radius:16px;padding:14px}
+.av{font-size:48px}
+.ok{color:#4ade80}.tr{color:#facc15}.es{color:#94a3b8}
+.btn{display:inline-block;margin:20px;padding:14px 22px;background:#22c55e;color:#fff;border-radius:30px;text-decoration:none;font-weight:bold}
+</style></head>
+<body>
+<h1>Fábrica de Contenido IA</h1>
+<p>Nueve agentes trabajando en un canal real, en directo.</p>
+<div class="grid" id="g"></div>
+<a class="btn" href="https://wa.me/34600000000?text=Hola, quiero una fábrica de contenido IA para mi negocio">Quiero la mía</a>
+<script>
+var A=[["🕵️","Investigador"],["🧭","Estratega"],["✍️","Guionista"],["🧐","Verificador"],["🎬","Producción"],["📣","Titulares"],["🚀","Publicación"],["💬","Comunidad"],["📊","Analista"]];
+var E={"es":"esperando","tr":"trabajando","ok":"terminado"},i=0;
+function pintar(){var h="";A.forEach(function(a,n){var c=n<i?"ok":n==i?"tr":"es";h+='<div class="card"><div class="av">'+a[0]+'</div><b>'+a[1]+'</b><div class="'+c+'">'+E[c]+'</div></div>';});document.getElementById("g").innerHTML=h;i=(i+1)%10;}
+pintar();setInterval(pintar,2500);
+</script></body></html>
