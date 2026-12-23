@@ -1,0 +1,47 @@
+{
+  "Investigador": {
+    "estado": "terminado",
+    "tarea": "Canal nuevo de videos cortos en espanol ",
+    "hora": "03:00:28"
+  },
+  "Estratega": {
+    "estado": "terminado",
+    "tarea": "Elige los 5 mejores videos de estas idea",
+    "hora": "03:00:43"
+  },
+  "Guionista": {
+    "estado": "trabajando",
+    "tarea": "prueba",
+    "hora": "04:02:25"
+  },
+  "Verificador": {
+    "estado": "terminado",
+    "tarea": "Revisa este guion:\n**[Gancho - 3 segundo",
+    "hora": "03:01:08"
+  },
+  "Produccion": {
+    "estado": "esperando",
+    "tarea": "-",
+    "hora": "-"
+  },
+  "Titulares": {
+    "estado": "esperando",
+    "tarea": "-",
+    "hora": "-"
+  },
+  "Publicacion": {
+    "estado": "esperando",
+    "tarea": "-",
+    "hora": "-"
+  },
+  "Comunidad": {
+    "estado": "esperando",
+    "tarea": "-",
+    "hora": "-"
+  },
+  "Analista": {
+    "estado": "esperando",
+    "tarea": "-",
+    "hora": "-"
+  }
+}
